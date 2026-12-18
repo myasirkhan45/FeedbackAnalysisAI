@@ -1,0 +1,15 @@
+# FeedbackIQ - Python 3.11 recommended
+# The first five analysis functions use only standard Python.
+
+# LLM and structured output
+langchain-core
+langchain-groq
+pydantic>=2,<3
+python-dotenv
+
+# CSV processing and dashboard
+pandas
+streamlit
+plotly
+
+# Tests
